@@ -39,8 +39,8 @@ footer{background:var(--navy);color:#F0DCC0;font:14px/1.6 Nunito,Arial,sans-seri
 <header><small>ORACIONES DE CONSUELO</small><br><span class="kicker">Regalo gratis · 3 días y 1 audio</span><h1>3 días de oración por tus hijos</h1><p>Un PDF con 3 oraciones y un audio corto.</p><img src="domo.jpg" alt="Una mujer abrazada por Jesús, con luz dorada de atardecer"></header>
 <main class="wrap"><form id="f" data-word="HIJOS" data-endpoint="https://7f2bed58.sibforms.com/serve/MUIFAAhQol9dBK-j-3AP8EzZeSwiCsNsSf7xsqAuR8HAlltBTl3jTLEiJAryEtrtZVZfifncHEug0R2dTlmdOS0MZnRSBJWYWDlhBESAwL6MxtZgFYo-4f87S3_F3Lvo8ds_sn49fstFmdX9ri-lfit_Mi4i5I_cbzhMcbk950lei_S2k-Hg8K9v1c1PiqflzsdgLIH2eBmLo9GleA==" action="https://7f2bed58.sibforms.com/serve/MUIFAAhQol9dBK-j-3AP8EzZeSwiCsNsSf7xsqAuR8HAlltBTl3jTLEiJAryEtrtZVZfifncHEug0R2dTlmdOS0MZnRSBJWYWDlhBESAwL6MxtZgFYo-4f87S3_F3Lvo8ds_sn49fstFmdX9ri-lfit_Mi4i5I_cbzhMcbk950lei_S2k-Hg8K9v1c1PiqflzsdgLIH2eBmLo9GleA==" method="post"><h2>¿A qué correo te lo mandamos?</h2>
 <input type="email" name="EMAIL" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
-<label class="c"><input type="checkbox" id="ok" required> <span>Acepto los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a></span></label>
 <button class="btn" id="b" type="submit">Enviarme mi regalo</button>
+<p class="hint">Al enviar aceptas los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
 <p class="hint">Gratis. Te llega en unos minutos. Puedes darte de baja cuando quieras.</p>
 <p class="hint">Te escribimos desde <a href="mailto:oracionesdeconsuelo@nacremedia.com">oracionesdeconsuelo@nacremedia.com</a>.</p><div class="msg" id="m"></div></form>
 <h2>Una escena que quizá conoces</h2><p>Son las tres de la tarde y llevas todo el día con un nudo en el pecho.</p><p>No ha pasado nada malo. Pero cargas con sus preocupaciones como si fueran tuyas, porque lo son.</p><p>Y lo único que sale es: «Señor, cuídalos». Sientes que se queda corto, y que nadie te pregunta cómo estás tú.</p>
@@ -51,7 +51,7 @@ footer{background:var(--navy);color:#F0DCC0;font:14px/1.6 Nunito,Arial,sans-seri
 (function(){var f=document.getElementById("f"),c=document.getElementById("ok"),b=document.getElementById("b"),m=document.getElementById("m");
 var ENDPOINT=f.getAttribute("data-endpoint"),WORD=f.getAttribute("data-word");
 window.addEventListener("pageshow",function(){b.disabled=false});
-f.addEventListener("submit",function(e){e.preventDefault();if(!c.checked){c.focus();return}b.disabled=true;window.fbq&&fbq("track","Lead");
+f.addEventListener("submit",function(e){e.preventDefault();b.disabled=true;window.fbq&&fbq("track","Lead");
 var go=function(){location.href="oferta-21-dias.html?guia="+WORD};
 if(ENDPOINT.indexOf("[")===0){m.style.display="block";m.textContent="(PRUEBA: el formulario aún no está conectado a Brevo.)";setTimeout(go,900);return}
 var d=new URLSearchParams();d.set("EMAIL",f.EMAIL.value);d.set("email_address_check","");d.set("locale","es");d.set("html_type","simple");

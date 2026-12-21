@@ -39,8 +39,8 @@ footer{background:var(--navy);color:#F0DCC0;font:14px/1.6 Nunito,Arial,sans-seri
 <header><small>ORACIONES DE CONSUELO</small><br><span class="kicker">Regalo gratis · 7 oraciones y 1 audio</span><h1>7 oraciones para cuando todo pesa</h1><p>Un PDF con 7 oraciones cortas y un audio para esta noche.</p><img src="domo.jpg" alt="Una mujer abrazada por Jesús, con luz dorada de atardecer"></header>
 <main class="wrap"><form id="f" data-word="CONSUELO" data-endpoint="https://7f2bed58.sibforms.com/serve/MUIFACCTe4n2RwY3r46g3gNlHQQelG1Rwh5WT_qJwxZmFio9CMnx_xWPZv6qCkFH74bh2DW1ARgyE8oHJS4HxCaHdpRjaVesbfwP0rdBIZVvyrB5PfUMUu-iG2kdnjJjBzB6DOwpWUOfgs-j3sodEt0-CLlEInn2oGTHg3VnHIg2U8wsUbk9bGb32FXUEvOZQ8gUmshsQeKviXSp0w==" action="https://7f2bed58.sibforms.com/serve/MUIFACCTe4n2RwY3r46g3gNlHQQelG1Rwh5WT_qJwxZmFio9CMnx_xWPZv6qCkFH74bh2DW1ARgyE8oHJS4HxCaHdpRjaVesbfwP0rdBIZVvyrB5PfUMUu-iG2kdnjJjBzB6DOwpWUOfgs-j3sodEt0-CLlEInn2oGTHg3VnHIg2U8wsUbk9bGb32FXUEvOZQ8gUmshsQeKviXSp0w==" method="post"><h2>¿A qué correo te lo mandamos?</h2>
 <input type="email" name="EMAIL" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
-<label class="c"><input type="checkbox" id="ok" required> <span>Acepto los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a></span></label>
 <button class="btn" id="b" type="submit">Enviarme mi regalo</button>
+<p class="hint">Al enviar aceptas los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
 <p class="hint">Gratis. Te llega en unos minutos. Puedes darte de baja cuando quieras.</p>
 <p class="hint">Te escribimos desde <a href="mailto:oracionesdeconsuelo@nacremedia.com">oracionesdeconsuelo@nacremedia.com</a>.</p><div class="msg" id="m"></div></form>
 <h2>Una escena que quizá conoces</h2><p>Es de noche y la casa por fin se queda en silencio.</p><p>Te sientas un momento. Todo el día fuiste cuidando, resolviendo, aguantando.</p><p>Y ahora que nadie te necesita, lo que pesa se sienta contigo. Solo te viene una frase: «ya no puedo más».</p>
@@ -51,7 +51,7 @@ footer{background:var(--navy);color:#F0DCC0;font:14px/1.6 Nunito,Arial,sans-seri
 (function(){var f=document.getElementById("f"),c=document.getElementById("ok"),b=document.getElementById("b"),m=document.getElementById("m");
 var ENDPOINT=f.getAttribute("data-endpoint"),WORD=f.getAttribute("data-word");
 window.addEventListener("pageshow",function(){b.disabled=false});
-f.addEventListener("submit",function(e){e.preventDefault();if(!c.checked){c.focus();return}b.disabled=true;window.fbq&&fbq("track","Lead");
+f.addEventListener("submit",function(e){e.preventDefault();b.disabled=true;window.fbq&&fbq("track","Lead");
 var go=function(){location.href="oferta-21-dias.html?guia="+WORD};
 if(ENDPOINT.indexOf("[")===0){m.style.display="block";m.textContent="(PRUEBA: el formulario aún no está conectado a Brevo.)";setTimeout(go,900);return}
 var d=new URLSearchParams();d.set("EMAIL",f.EMAIL.value);d.set("email_address_check","");d.set("locale","es");d.set("html_type","simple");
